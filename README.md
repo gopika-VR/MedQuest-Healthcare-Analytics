@@ -6,7 +6,7 @@
 
 ## 📌 Project Overview
 
-MedQuest is a healthcare analytics project that uses Python and Power BI to transform raw medical data into meaningful insights through interactive dashboards.
+MedQuest is a healthcare analytics project that transforms raw medical data into meaningful insights using Python and Power BI.
 
 ## 🛠️ Tools & Technologies
 
@@ -24,7 +24,15 @@ MedQuest is a healthcare analytics project that uses Python and Power BI to tran
 - Medical specialty analysis
 - Interactive dashboard and filters
 
-## 📊 Project Workflow
+## 📊 Dashboard Preview
+
+### Healthcare Overview
+![Healthcare Overview](Images/dashboard-overview.png)
+
+### Medical Records Analysis
+![Medical Records Analysis](Images/medical-records.png)
+
+## 🔄 Project Workflow
 
 ```text
 Raw Medical Data
@@ -42,6 +50,9 @@ Healthcare Insights
 
 ```text
 MedQuest/
+├── Images/
+│   ├── dashboard-overview.png
+│   └── medical-records.png
 ├── data_cleaning.py
 ├── README.md
 └── .gitignore
