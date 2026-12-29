@@ -27,10 +27,10 @@ MedQuest is a healthcare analytics project that transforms raw medical data into
 ## 📊 Dashboard Preview
 
 ### Healthcare Overview
-![Healthcare Overview]
+Healthcare Overview
 
 ### Medical Records Analysis
-![Medical Records Analysis]
+Medical Records Analysis
 
 ## 🔄 Project Workflow
 
